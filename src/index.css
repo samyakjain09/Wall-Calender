@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --app-bg: #f7f3ee;
+  --app-bg-accent: #eadfd0;
+  --panel: rgba(255, 251, 247, 0.64);
+  --panel-strong: rgba(255, 252, 248, 0.82);
+  --cell-bg: rgba(255, 255, 255, 0.58);
+  --cell-bg-hover: rgba(255, 255, 255, 0.76);
+  --range-soft: rgba(251, 191, 36, 0.18);
+  --range-soft-border: rgba(245, 158, 11, 0.28);
+  --range-strong: linear-gradient(135deg, #0f766e, #155e75);
+  --today-bg: rgba(20, 83, 45, 0.08);
+  --today-border: rgba(21, 128, 61, 0.18);
+  --today-text: #166534;
+  --note-chip: rgba(15, 118, 110, 0.12);
+  --note-chip-text: #115e59;
+  --focus-ring: rgba(13, 148, 136, 0.8);
+  --ring-chip: #fff8f0;
+  --text-primary: #1f2937;
+  --text-secondary: rgba(31, 41, 55, 0.76);
+  --text-muted: rgba(31, 41, 55, 0.54);
+  --text-faint: rgba(31, 41, 55, 0.38);
+  --glow: rgba(255, 209, 102, 0.5);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --app-bg: #07111f;
+  --app-bg-accent: #12253c;
+  --panel: rgba(8, 19, 35, 0.68);
+  --panel-strong: rgba(8, 19, 35, 0.86);
+  --cell-bg: rgba(17, 34, 58, 0.7);
+  --cell-bg-hover: rgba(26, 47, 76, 0.82);
+  --range-soft: rgba(96, 165, 250, 0.14);
+  --range-soft-border: rgba(96, 165, 250, 0.26);
+  --range-strong: linear-gradient(135deg, #22c55e, #0891b2);
+  --today-bg: rgba(59, 130, 246, 0.14);
+  --today-border: rgba(96, 165, 250, 0.24);
+  --today-text: #bfdbfe;
+  --note-chip: rgba(34, 197, 94, 0.16);
+  --note-chip-text: #bbf7d0;
+  --focus-ring: rgba(34, 211, 238, 0.75);
+  --ring-chip: #dbeafe;
+  --text-primary: #eff6ff;
+  --text-secondary: rgba(239, 246, 255, 0.8);
+  --text-muted: rgba(191, 219, 254, 0.62);
+  --text-faint: rgba(191, 219, 254, 0.38);
+  --glow: rgba(56, 189, 248, 0.26);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  background: var(--app-bg);
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+textarea {
+  resize: vertical;
+}
+
+#root {
+  min-height: 100vh;
+}
